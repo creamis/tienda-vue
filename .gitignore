@@ -1,0 +1,18 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependency directories
+node_modules/
+
+# Bundle output
+dist/
+dist-ssr/
+*.local
+
+# Editor folders
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
